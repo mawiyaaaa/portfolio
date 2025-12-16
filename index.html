@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maria Isabel Diño Cornejo — CV</title>
+
+  <style>
+    :root{
+      --bg:#fff1f7;
+      --card:#ffffff;
+      --text:#2d1b26;
+      --muted:#6b4b5c;
+      --primary:#7a2c5a;
+      --accent:#ff4fa3;
+      --line:rgba(122,44,90,.15);
+      --shadow:0 12px 28px rgba(122,44,90,.12);
+      --radius:18px;
+    }
+    *{margin:0;padding:0;box-sizing:border-box;font-family:"Segoe UI",Tahoma,Verdana,sans-serif;}
+    body{background:var(--bg);color:var(--text);line-height:1.6;}
+    a{text-decoration:none;color:inherit;}
+    .container{max-width:1050px;margin:auto;padding:0 20px;}
+
+    /* NAV */
+    .nav{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--line);z-index:50}
+    .nav .wrap{display:flex;justify-content:space-between;align-items:center;padding:12px 0}
+    .brand{font-weight:800;color:var(--primary)}
+    .nav a{margin-left:10px;font-size:.95rem;color:var(--muted)}
+    .nav a:hover{color:var(--primary)}
+
+    /* HERO */
+    header{padding:40px 0}
+    .hero{background:linear-gradient(135deg,var(--primary),#b03a78);color:#fff;border-radius:var(--radius);padding:26px;box-shadow:var(--shadow)}
+    .hero-grid{display:grid;grid-template-columns:160px 1fr;gap:18px;align-items:center}
+
+    .photoBtn{border:none;background:none;cursor:pointer}
+    .photo{width:150px;height:150px;border-radius:18px;object-fit:cover;border:3px solid #fff}
+    .hint{font-size:.85rem;opacity:.85;text-align:center}
+
+    .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+    .chip{background:rgba(255,255,255,.15);padding:6px 12px;border-radius:999px;font-size:.9rem}
+
+    section{padding:22px 0}
+    .card{background:#fff;border-radius:var(--radius);padding:22px;box-shadow:var(--shadow)}
+    h2{color:var(--primary);margin-bottom:12px;text-transform:uppercase;font-size:1.3rem}
+    h3{color:var(--accent);margin-bottom:6px}
+
+    .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+    ul{padding-left:0}
+    li{list-style:none;padding-left:18px;position:relative;margin:6px 0}
+    li::before{content:"•";position:absolute;left:0;color:var(--accent)}
+
+    .tag{display:inline-block;background:#ffe3f1;color:#6b1946;border-radius:999px;padding:6px 10px;font-size:.85rem;margin:4px 6px 0 0}
+
+    .seminar{display:flex;justify-content:space-between;gap:10px;border-left:6px solid var(--accent);padding:14px;border-radius:14px;background:#fff;margin-bottom:10px}
+
+    footer{text-align:center;color:var(--muted);padding:20px}
+
+    /* MODAL */
+    .modal{position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:rgba(0,0,0,.6)}
+    .modal.open{display:flex}
+    .modal img{max-width:90%;border-radius:18px}
+
+    @media(max-width:760px){
+      .hero-grid{grid-template-columns:1fr;text-align:center}
+      .grid2{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="nav">
+  <div class="container wrap">
+    <div class="brand">Maria Isabel Cornejo • CV</div>
+    <div>
+      <a href="#education">Education</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#seminars">Seminars</a>
+    </div>
+  </div>
+</div>
+
+<header>
+  <div class="container">
+    <div class="hero">
+      <div class="hero-grid">
+        <button class="photoBtn" id="openModal">
+          <img src="isabel.png" class="photo" alt="Profile photo">
+          <div class="hint">Click to enlarge</div>
+        </button>
+        <div>
+          <h1>Maria Isabel Diño Cornejo</h1>
+          <p>BS IT Student • Mobile & Web Technology • UI/UX • QA</p>
+          <div class="chips">
+            <span class="chip">📍 Naic, Cavite</span>
+            <span class="chip">📞 0915 743 3417</span>
+            <span class="chip">✉️ isabelcornejomaria15@gmail.com</span>
+            <a class="chip" href="https://www.linkedin.com/in/isabelcornejo" target="_blank">LinkedIn</a>
+            <a class="chip" href="Cornejo,_20Maria_20Isabel_BSIT401.pdf" target="_blank">Download PDF</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section id="education">
+  <div class="container card">
+    <h2>Education</h2>
+    <div class="grid2">
+      <div>
+        <h3>Lyceum of the Philippines University Cavite</h3>
+        <p><strong>BS Information Technology</strong><br>Mobile & Web Technology<br>4th Year Student</p>
+      </div>
+      <div>
+        <h3>St. Jude Parish School</h3>
+        <p>STEM — Senior High School</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="container card">
+    <h2>Leadership Experience</h2>
+    <h3>Documentation Committee</h3>
+    <p><em>CEACS — A.Y. 2022–2023</em></p>
+    <ul>
+      <li>Led cross-functional teams to deliver projects on time</li>
+      <li>Organized workflows and task priorities</li>
+      <li>Mentored new members and standardized documentation</li>
+      <li>Tracked tasks and communicated progress to stakeholders</li>
+      <li>Ensured accuracy and consistency across deliverables</li>
+    </ul>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="container card">
+    <h2>Skills</h2>
+
+    <h3>Technical</h3>
+    <span class="tag">UI/UX Design</span>
+    <span class="tag">Figma</span>
+    <span class="tag">Canva</span>
+    <span class="tag">HTML</span>
+    <span class="tag">Java</span>
+    <span class="tag">Python</span>
+    <span class="tag">MySQL</span>
+    <span class="tag">Manual Testing</span>
+    <span class="tag">Functional Testing</span>
+
+    <h3 style="margin-top:12px">Soft Skills</h3>
+    <span class="tag">Documentation</span>
+    <span class="tag">Communication</span>
+    <span class="tag">Adaptability</span>
+    <span class="tag">Organization</span>
+    <span class="tag">Attention to Detail</span>
+  </div>
+</section>
+
+<section id="seminars">
+  <div class="container card">
+    <h2>Seminars & Trainings</h2>
+
+    <div class="seminar">
+      <div>
+        <strong>11th COECSA Research Colloquium</strong><br>
+        LPU Cavite
+      </div>
+      <strong>2025</strong>
+    </div>
+
+    <div class="seminar">
+      <div>
+        <strong>Cybersecurity & IT Industry Seminar</strong><br>
+        Baguio City
+      </div>
+      <strong>2025</strong>
+    </div>
+
+    <div class="seminar">
+      <div>
+        <strong>CCNA: Introduction to Networks</strong><br>
+        Cisco Networking Academy
+      </div>
+      <strong>2025</strong>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  © 2025 Maria Isabel Diño Cornejo — CV Website
+</footer>
+
+<!-- MODAL -->
+<div class="modal" id="modal">
+  <img src="isabel.png" alt="Profile enlarged">
+</div>
+
+<script>
+  const modal=document.getElementById("modal");
+  document.getElementById("openModal").onclick=()=>modal.classList.add("open");
+  modal.onclick=()=>modal.classList.remove("open");
+</script>
+
+</body>
+</html>
